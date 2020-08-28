@@ -1,0 +1,5 @@
+Prva nedelja: Postavljenja scena kao i arena.
+
+![](https://raw.githubusercontent.com/MATF-RG19/RG151-pewpew/master/Screenshots/Submit1.png)
+
+Plan za sledeću: Napraviti funkcionalni aviončić. Srediti još malo okruženje.
