@@ -17,3 +17,9 @@ Treća nedelja:Uradjena animacija arene i pucanja aviona
 ![](https://raw.githubusercontent.com/MATF-RG19/RG151-pewpew/master/Screenshots/Submit3.png)
 
 Plan za sledeću: Dodavanje prepreka
+
+Četvrta nedelja:Prepreke dodate
+
+![](https://raw.githubusercontent.com/MATF-RG19/RG151-pewpew/master/Screenshots/Submit4.png)
+
+Plan za sledeću:Uraditi interakcije izmedju objekata
