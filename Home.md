@@ -23,3 +23,7 @@ Plan za sledeću: Dodavanje prepreka
 ![](https://raw.githubusercontent.com/MATF-RG19/RG151-pewpew/master/Screenshots/Submit4.png)
 
 Plan za sledeću:Uraditi interakcije izmedju objekata
+
+Peta nedelja:Odradjenje sve interakcije
+
+![](https://raw.githubusercontent.com/MATF-RG19/RG151-pewpew/master/Screenshots/Submit5.png)
